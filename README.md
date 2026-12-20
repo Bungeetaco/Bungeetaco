@@ -15,9 +15,9 @@
 
 ### About me
 
-I run my own infrastructure and build the pieces that are missing from it. Most of what I publish starts as a problem on my own network or desktop: a smart-home device with no local API, a Windows audio tool that should run on Linux, a tablet that deserves a second life as a wall panel.
+I run my own infrastructure and build the pieces that are missing from it. Most of what I publish starts as a problem on my own network or desktop: a smart-home device with no local API, a Windows audio tool that should run on Linux, a Meta Portal that could work as a wall panel.
 
-I work on **Arch Linux (CachyOS)** with **KDE Plasma**, host my code on my own **Forgejo** instance, and mirror selected repositories to GitHub. Forgejo is the source of truth; if the two differ, trust [git.bungee.systems](https://git.bungee.systems/bungee).
+I work on Arch Linux (CachyOS) with KDE Plasma, host my code on my own Forgejo instance, and mirror selected repositories to GitHub. Forgejo is the source of truth; if the two differ, trust [git.bungee.systems](https://git.bungee.systems/bungee).
 
 ---
 
@@ -26,8 +26,8 @@ I work on **Arch Linux (CachyOS)** with **KDE Plasma**, host my code on my own *
 - **Home automation**: Home Assistant integrations, often for devices and services that have no official support
 - **Linux systems and homelab**: Arch packaging, system configuration, containers, UniFi networking
 - **Desktop customization**: KDE Plasma themes, KWin effects, video wallpapers, boot screens
-- **Kiosk and portal devices**: rooting and provisioning hardware for a second life as wall panels
-- **Music production on Linux**: getting FL Studio and Windows plugins to behave under Wine
+- **Kiosk and portal devices**: rooting and provisioning hardware for reuse as wall panels
+- **Music production on Linux**: getting FL Studio and Windows plugins to run under Wine
 - **Minecraft server infrastructure**: plugins, hub and operations tooling for my own network
 
 ---
@@ -75,4 +75,4 @@ I work on **Arch Linux (CachyOS)** with **KDE Plasma**, host my code on my own *
 
 ### Get in touch
 
-Open an issue on the relevant repository, on either host. I am happy to talk about **Home Assistant integrations, reverse engineering consumer hardware, or audio production on Linux**.
+Open an issue on the relevant repository, on either host. I am happy to talk about Home Assistant integrations, reverse engineering consumer hardware, or audio production on Linux.
